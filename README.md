@@ -29,326 +29,282 @@ Publish the website in the given URL.
 Figma
 
 # CODE:
+home page html and css
 
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html>
 <head>
-    <title>TECHNOVATE 2026</title>
-
-    <style>
-        body {
-            background-color: #17152E;
-            color: white;
-            font-family: Arial;
-            text-align: center;
-            margin: 0;
-        }
-
-        nav {
-            background-color: #24213F;
-            padding: 20px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
-
-        .main {
-            padding: 50px;
-        }
-
-        h1 {
-            font-size: 55px;
-        }
-
-        .year {
-            color: #A78BFA;
-        }
-
-        button {
-            background-color: #6C4CF1;
-            color: white;
-            padding: 15px 30px;
-            border: none;
-            border-radius: 8px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: #8B72F5;
-        }
-
-        .events {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            padding: 20px;
-        }
-
-        .card {
-            background-color: #24213F;
-            padding: 25px;
-            width: 250px;
-            border-radius: 10px;
-        }
-    </style>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <nav>
-        <b>TECHNOVATE 2026</b>
-
-        <a href="index.html">HOME</a>
-        <a href="#about">ABOUT</a>
-        <a href="#events">EVENTS</a>
-        <a href="#schedule">SCHEDULE</a>
-        <a href="registration.html">REGISTER</a>
-    </nav>
-
-    <div class="main" id="about">
-
-        <h1>TECHNOVATE <span class="year">2026</span></h1>
-
-        <h3>THE FUTURE STARTS HERE</h3>
-
-        <p>
-            Join us for an exciting technology festival featuring
-            innovation, coding, robotics and creativity.
-        </p>
-
-        <h3>20 DECEMBER 2026 | 9:00 AM ONWARDS</h3>
-
-        <p>Saveetha Engineering College, Chennai</p>
-
-        <br>
-
-        <button onclick="window.location.href='registration.html'">
-            REGISTER NOW
-        </button>
-
-    </div>
-
-    <h2 id="events">EXPLORE OUR EVENTS</h2>
-
-    <div class="events">
-
-        <div class="card">
-            <h3>CODING</h3>
-            <p>Programming challenges and competitions.</p>
-        </div>
-
-        <div class="card">
-            <h3>ROBOTICS</h3>
-            <p>Explore robotics and automation.</p>
-        </div>
-
-        <div class="card">
-            <h3>INNOVATION</h3>
-            <p>Discover creative technology ideas.</p>
-        </div>
-
-    </div>
-
+<div class="home-page" ><div class="rectangle" ></div>
+<div class="div" ></div>
+<div class="text-wrapper" >ABOUT</div>
+<div class="text-wrapper-2" >technovate 2026</div>
+<div class="text-wrapper-3" >HOME</div>
+<div class="text-wrapper-4" >SCHEDULE</div>
+<div class="text-wrapper-5" >EVENTS</div>
+<div class="text-wrapper-6" >REGISTER</div>
+<div class="text-wrapper-7" >TECHNOVATE</div>
+<div class="text-wrapper-8" >2026</div>
+<div class="text-wrapper-9" >THE FUTURE STARTS HERE</div>
+<div class="text-wrapper-10" >T</div>
+<p class="p" >20 DECEMBER 2026 | 9:00 AM ONWARDS</p>
+<p class="text-wrapper-11" >VENUE: SAVEETHA ENGINEERING COLLEGE, CHENNAI</p>
+<div class="rectangle-2" ></div>
+<div class="text-wrapper-12" >register now</div>
+<div class="text-wrapper-13" >EXPLORE OUR EVENTS</div>
+<div class="rectangle-3" ></div>
+<div class="text-wrapper-14" >t</div></div>
 </body>
 </html>
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>TECHNOVATE 2026 - Registration</title>
+Fast
 
-    <style>
-        body {
-            background-color: #17152E;
-            color: white;
-            font-family: Arial;
-            text-align: center;
-            margin: 0;
-        }
+Smart
 
-        nav {
-            background-color: #24213F;
-            padding: 20px;
-        }
+index.html
+globals.css
+style.css
+.home-page {
+  background-color: #17152e;
+  overflow: hidden;
+  width: 100%;
+  min-width: 2371px;
+  min-height: 1814px;
+  position: relative;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
+.home-page .rectangle {
+  position: absolute;
+  top: 1674px;
+  left: 0;
+  width: 2608px;
+  height: 140px;
+  background-color: #24213f;
+}
 
-        .container {
-            background-color: #24213F;
-            width: 450px;
-            margin: 40px auto;
-            padding: 30px;
-            border-radius: 10px;
-        }
+.home-page .div {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2608px;
+  height: 90px;
+  background-color: #24213f;
+}
 
-        input, select {
-            width: 90%;
-            padding: 12px;
-            margin: 10px;
-            border: none;
-            border-radius: 5px;
-            box-sizing: border-box;
-        }
+.home-page .text-wrapper {
+  position: absolute;
+  top: 33px;
+  left: 984px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-        button {
-            background-color: #6C4CF1;
-            color: white;
-            padding: 14px 25px;
-            border: none;
-            border-radius: 5px;
-            font-size: 16px;
-            cursor: pointer;
-        }
+.home-page .text-wrapper-2 {
+  position: absolute;
+  top: 17px;
+  left: 391px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
 
-        button:hover {
-            background-color: #8B72F5;
-        }
-    </style>
-</head>
+.home-page .text-wrapper-3 {
+  position: absolute;
+  top: 32px;
+  left: 872px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-<body>
+.home-page .text-wrapper-4 {
+  position: absolute;
+  top: 32px;
+  left: 1248px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-    <nav>
-        <b>TECHNOVATE 2026</b>
-        <a href="index.html">HOME</a>
-        <a href="index.html#events">EVENTS</a>
-    </nav>
+.home-page .text-wrapper-5 {
+  position: absolute;
+  top: 32px;
+  left: 1112px;
+  width: 121px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-    <div class="container">
+.home-page .text-wrapper-6 {
+  position: absolute;
+  top: 32px;
+  left: 1455px;
+  width: 120px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-        <h1>EVENT REGISTRATION</h1>
+.home-page .text-wrapper-7 {
+  position: absolute;
+  top: 366px;
+  left: 561px;
+  width: 934px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 96px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-        <p>Register for TECHNOVATE 2026</p>
+.home-page .text-wrapper-8 {
+  position: absolute;
+  top: 335px;
+  left: 1304px;
+  width: 422px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #b472ea;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
 
-        <form action="confirmation.html" method="get">
+.home-page .text-wrapper-9 {
+  position: absolute;
+  top: 594px;
+  left: 908px;
+  font-family: "Roboto Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-            <input type="text" name="name"
-                   placeholder="Full Name" required>
+.home-page .text-wrapper-10 {
+  position: absolute;
+  top: 233px;
+  left: 12px;
+  width: 2119px;
+  font-family: "Roboto Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #d1d5db;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-            <input type="email" name="email"
-                   placeholder="Email Address" required>
+.home-page .p {
+  position: absolute;
+  top: 812px;
+  left: 859px;
+  font-family: "Roboto Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-            <input type="tel" name="phone"
-                   placeholder="Phone Number" required>
+.home-page .text-wrapper-11 {
+  position: absolute;
+  top: 907px;
+  left: 946px;
+  width: 541px;
+  font-family: "Roboto Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-            <input type="text" name="college"
-                   placeholder="College Name" required>
+.home-page .rectangle-2 {
+  position: absolute;
+  top: 1057px;
+  left: 994px;
+  width: 358px;
+  height: 116px;
+  background-color: #6c4cf1;
+  border-radius: 8px;
+}
 
-            <input type="text" name="department"
-                   placeholder="Department" required>
+.home-page .text-wrapper-12 {
+  position: absolute;
+  top: 1094px;
+  left: 1070px;
+  font-family: "Roboto Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-            <select name="year" required>
-                <option value="">Select Year of Study</option>
-                <option>First Year</option>
-                <option>Second Year</option>
-                <option>Third Year</option>
-                <option>Fourth Year</option>
-            </select>
+.home-page .text-wrapper-13 {
+  position: absolute;
+  top: 1338px;
+  left: 994px;
+  font-family: "Roboto Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
 
-            <select name="event" required>
-                <option value="">Select Event</option>
-                <option>Coding</option>
-                <option>Robotics</option>
-                <option>Innovation</option>
-            </select>
+.home-page .rectangle-3 {
+  position: absolute;
+  top: 1674px;
+  left: 38px;
+  width: 350px;
+  height: 150px;
+  background-color: #24213f;
+  border-radius: 12px;
+}
 
-            <br><br>
-
-            <button type="submit">SUBMIT REGISTRATION</button>
-
-        </form>
-
-    </div>
-
-    <p>© 2026 TECHNOVATE | Saveetha Engineering College</p>
-
-</body>
-</html>
-
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Registration Successful</title>
-
-    <style>
-        body {
-            background-color: #17152E;
-            color: white;
-            font-family: Arial;
-            text-align: center;
-            margin: 0;
-        }
-
-        nav {
-            background-color: #24213F;
-            padding: 20px;
-        }
-
-        .container {
-            background-color: #24213F;
-            width: 500px;
-            margin: 100px auto;
-            padding: 40px;
-            border-radius: 10px;
-        }
-
-        h1 {
-            color: #A78BFA;
-        }
-
-        button {
-            background-color: #6C4CF1;
-            color: white;
-            padding: 15px 30px;
-            border: none;
-            border-radius: 5px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-    </style>
-</head>
-
-<body>
-
-    <nav>
-        <b>TECHNOVATE 2026</b>
-    </nav>
-
-    <div class="container">
-
-        <h1>✓</h1>
-
-        <h2>REGISTRATION SUCCESSFUL!</h2>
-
-        <p>Thank you for registering for TECHNOVATE 2026.</p>
-
-        <p>We look forward to seeing you!</p>
-
-        <h3>20 DECEMBER 2026</h3>
-
-        <p>Saveetha Engineering College, Chennai</p>
-
-        <br>
-
-        <a href="index.html">
-            <button>BACK TO HOME</button>
-        </a>
-
-    </div>
-
-    <p>© 2026 TECHNOVATE</p>
-
-</body>
-</html>
-
+.home-page .text-wrapper-14 {
+  position: absolute;
+  top: 942px;
+  left: 664px;
+  width: 301px;
+  font-family: "Roboto Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}       
 # OUTPUT:
 <img width="1917" height="973" alt="Screenshot 2026-12-06 191208" src="https://github.com/user-attachments/assets/b5b759b8-a52b-47dd-a379-d6653080c7c3" />
 <img width="1911" height="1072" alt="Screenshot 2026-12-06 191101" src="https://github.com/user-attachments/assets/df0ed9df-9410-48ee-847e-0b134b4e6b94" />
